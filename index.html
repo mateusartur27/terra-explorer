@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra Explorer - Excursão Marciana</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-rocket"></i>
+                <span>Terra Explorer</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#tours">Tours</a></li>
+                <li><a href="#wonders">7 Maravilhas</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#campaign">Campanha</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Bem-vindos à Terra</h1>
+            <p class="hero-subtitle">A mais incrível excursão interplanetária para marcianos</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Reserve Agora</button>
+                <button class="btn btn-secondary">Saiba Mais</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="planet-earth"></div>
+        </div>
+    </section>
+
+    <!-- Warning Section -->
+    <section class="warning-section">
+        <div class="container">
+            <div class="warning-card">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h3>Advertências Importantes</h3>
+                <ul class="warning-list">
+                    <li><i class="fas fa-mask"></i> Máscaras de oxigênio obrigatórias durante toda a viagem</li>
+                    <li><i class="fas fa-thermometer"></i> Prepare-se para variações extremas de temperatura</li>
+                    <li><i class="fas fa-shield-alt"></i> Proteção solar redobrada devido à proximidade da estrela</li>
+                    <li><i class="fas fa-virus"></i> Vacinação anti-terrestre necessária 30 dias antes da viagem</li>
+                    <li><i class="fas fa-water"></i> Hidratação constante - água marciana disponível a bordo</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tours Section -->
+    <section id="tours" class="tours-section">
+        <div class="container">
+            <h2 class="section-title">Nossos Tours Exclusivos</h2>
+            <div class="tours-grid">
+                <div class="tour-card">
+                    <div class="tour-image">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>Tour Urbano</h3>
+                    <p>Explore as metrópoles terrestres</p>
+                    <div class="price">2.500 Créditos Marcianos</div>
+                    <ul class="tour-features">
+                        <li>5 dias</li>
+                        <li>Hotéis 5 estrelas</li>
+                        <li>Guia especializado</li>
+                    </ul>
+                </div>
+                
+                <div class="tour-card">
+                    <div class="tour-image">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Tour Aventura</h3>
+                    <p>Montanhas e paisagens naturais</p>
+                    <div class="price">3.200 Créditos Marcianos</div>
+                    <ul class="tour-features">
+                        <li>7 dias</li>
+                        <li>Acampamentos seguros</li>
+                        <li>Atividades radicais</li>
+                    </ul>
+                </div>
+                
+                <div class="tour-card featured">
+                    <div class="tour-image">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Tour Completo</h3>
+                    <p>Experiência total da Terra</p>
+                    <div class="price">5.000 Créditos Marcianos</div>
+                    <ul class="tour-features">
+                        <li>14 dias</li>
+                        <li>Todas as maravilhas</li>
+                        <li>VIP Experience</li>
+                    </ul>
+                    <div class="featured-badge">Mais Popular</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7 Wonders Section -->
+    <section id="wonders" class="wonders-section">
+        <div class="container">
+            <h2 class="section-title">As 7 Maravilhas do Mundo Terrestre</h2>
+            <div class="wonders-grid">
+                <div class="wonder-card">
+                    <div class="wonder-image">
+                        <i class="fas fa-monument"></i>
+                    </div>
+                    <h3>Cristo Redentor</h3>
+                    <p>Rio de Janeiro, Brasil</p>
+                    <div class="wonder-description">
+                        Majestosa estátua de 38 metros observando a cidade maravilhosa
+                    </div>
+                </div>
+                
+                <div class="wonder-card">
+                    <div class="wonder-image">
+                        <i class="fas fa-fort-awesome"></i>
+                    </div>
+                    <h3>Muralha da China</h3>
+                    <p>China</p>
+                    <div class="wonder-description">
+                        Impressionante fortificação de mais de 21.000 km de extensão
+                    </div>
+                </div>
+                
+                <div class="wonder-card">
+                    <div class="wonder-image">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Machu Picchu</h3>
+                    <p>Peru</p>
+                    <div class="wonder-description">
+                        Cidade perdida dos Incas nas alturas dos Andes
+                    </div>
+                </div>
+                
+                <div class="wonder-card">
+                    <div class="wonder-image">
+                        <i class="fas fa-chess-rook"></i>
+                    </div>
+                    <h3>Chichen Itzá</h3>
+                    <p>México</p>
+                    <div class="wonder-description">
+                        Pirâmide maia com conhecimentos astronômicos avançados
+                    </div>
+                </div>
+                
+                <div class="wonder-card">
+                    <div class="wonder-image">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Coliseu</h3>
+                    <p>Roma, Itália</p>
+                    <div class="wonder-description">
+                        Anfiteatro romano que comportava 50.000 espectadores
+                    </div>
+                </div>
+                
+                <div class="wonder-card">
+                    <div class="wonder-image">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <h3>Taj Mahal</h3>
+                    <p>Índia</p>
+                    <div class="wonder-description">
+                        Mausoléu de mármore branco, símbolo do amor eterno
+                    </div>
+                </div>
+                
+                <div class="wonder-card">
+                    <div class="wonder-image">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <h3>Petra</h3>
+                    <p>Jordânia</p>
+                    <div class="wonder-description">
+                        Cidade rosa esculpida nas rochas do deserto
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">Serviços Inclusos</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Trajes Terrestres</h3>
+                    <p>Roupas adaptadas para o clima terrestre, incluindo proteção UV e regulação térmica</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Alimentação Adaptada</h3>
+                    <p>Cardápio especial com comidas terrestres adaptadas ao paladar marciano</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-language"></i>
+                    <h3>Tradutor Universal</h3>
+                    <p>Dispositivo de tradução simultânea para todos os idiomas terrestres</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-hospital"></i>
+                    <h3>Assistência Médica</h3>
+                    <p>Equipe médica especializada em fisiologia marciana 24h</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-camera"></i>
+                    <h3>Fotografia Profissional</h3>
+                    <p>Registro completo da sua experiência terrestre em ultra resolução</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Comunicação Interplanetária</h3>
+                    <p>Mantenha contato com Marte durante toda a viagem</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clothing Options Section -->
+    <section class="clothing-section">
+        <div class="container">
+            <h2 class="section-title">Opções de Vestuário</h2>
+            <div class="clothing-grid">
+                <div class="clothing-card">
+                    <i class="fas fa-sun"></i>
+                    <h3>Clima Tropical</h3>
+                    <ul>
+                        <li>Tecidos respiráveis</li>
+                        <li>Proteção UV máxima</li>
+                        <li>Cores claras e refletivas</li>
+                        <li>Ventilação integrada</li>
+                    </ul>
+                </div>
+                
+                <div class="clothing-card">
+                    <i class="fas fa-snowflake"></i>
+                    <h3>Clima Frio</h3>
+                    <ul>
+                        <li>Isolamento térmico avançado</li>
+                        <li>Camadas aquecidas</li>
+                        <li>Resistente à umidade</li>
+                        <li>Aquecimento elétrico</li>
+                    </ul>
+                </div>
+                
+                <div class="clothing-card">
+                    <i class="fas fa-tuxedo"></i>
+                    <h3>Eventos Formais</h3>
+                    <ul>
+                        <li>Elegância terrestre</li>
+                        <li>Tecidos nobres adaptados</li>
+                        <li>Ajuste automático</li>
+                        <li>Auto-limpeza</li>
+                    </ul>
+                </div>
+                
+                <div class="clothing-card">
+                    <i class="fas fa-hiking"></i>
+                    <h3>Aventura</h3>
+                    <ul>
+                        <li>Ultra resistente</li>
+                        <li>Flexibilidade máxima</li>
+                        <li>Secagem rápida</li>
+                        <li>Múltiplos bolsos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campaign Section -->
+    <section id="campaign" class="campaign-section">
+        <div class="container">
+            <h2 class="section-title">Campanha de 12 Meses</h2>
+            <div class="campaign-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-month">Jan-Fev</div>
+                    <div class="timeline-content">
+                        <h4>Lançamento</h4>
+                        <p>Divulgação inicial e early bird</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-month">Mar-Abr</div>
+                    <div class="timeline-content">
+                        <h4>Expansão</h4>
+                        <p>Parcerias e influenciadores</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-month">Mai-Jun</div>
+                    <div class="timeline-content">
+                        <h4>Experiências</h4>
+                        <p>Depoimentos e cases de sucesso</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-month">Jul-Ago</div>
+                    <div class="timeline-content">
+                        <h4>Promoções Verão</h4>
+                        <p>Ofertas especiais de alta temporada</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-month">Set-Out</div>
+                    <div class="timeline-content">
+                        <h4>Consolidação</h4>
+                        <p>Fidelização e novos produtos</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-month">Nov-Dez</div>
+                    <div class="timeline-content">
+                        <h4>Encerramento</h4>
+                        <p>Black Friday e balanço anual</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advertisers Section -->
+    <section class="advertisers-section">
+        <div class="container">
+            <h2 class="section-title">Nossos Parceiros Anunciantes</h2>
+            <div class="advertisers-grid">
+                <div class="advertiser-card">
+                    <i class="fas fa-rocket"></i>
+                    <h3>SpaceMars Corp</h3>
+                    <p>Tecnologia de transporte interplanetário</p>
+                </div>
+                
+                <div class="advertiser-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Martian Insurance</h3>
+                    <p>Seguros para viagens espaciais</p>
+                </div>
+                
+                <div class="advertiser-card">
+                    <i class="fas fa-hotel"></i>
+                    <h3>Terra Hotels</h3>
+                    <p>Rede hoteleira adaptada para marcianos</p>
+                </div>
+                
+                <div class="advertiser-card">
+                    <i class="fas fa-pills"></i>
+                    <h3>Red Planet Pharma</h3>
+                    <p>Medicamentos e suplementos especializados</p>
+                </div>
+                
+                <div class="advertiser-card">
+                    <i class="fas fa-shopping-bag"></i>
+                    <h3>Mars Fashion</h3>
+                    <p>Moda terrestre para marcianos</p>
+                </div>
+                
+                <div class="advertiser-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Galactic Food</h3>
+                    <p>Alimentação gourmet interplanetária</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Endereço</h4>
+                            <p>Setor 7, Colônia Olympus<br>Planeta Marte</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-satellite"></i>
+                        <div>
+                            <h4>Comunicação</h4>
+                            <p>Frequência: 892.4 MHz<br>Canal: Terra-Explorer-1</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horário</h4>
+                            <p>Sol 1-7: 08:00 às 20:00<br>Horário Marciano</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nome Marciano" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Comunicador Quantum" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Terra Explorer</h4>
+                    <p>A primeira agência de turismo interplanetário especializada em excursões para a Terra.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#tours">Tours</a></li>
+                        <li><a href="#wonders">7 Maravilhas</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Equipe</h4>
+                    <div class="team-credits">
+                        <p><strong>Sprint 1:</strong></p>
+                        <ul>
+                            <li>Julio - Tópicos de Turismo</li>
+                            <li>Philipe - Preços do Tour</li>
+                            <li>Pedro - Serviços Associados</li>
+                            <li>Mateus - Advertências</li>
+                            <li>João - Campanha 12 meses</li>
+                        </ul>
+                        <p><strong>Sprint 2:</strong></p>
+                        <ul>
+                            <li>Otavio - Arte da Capa</li>
+                            <li>Mateus - 7 Maravilhas</li>
+                            <li>João Pedro - Roupas & Campanha</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Terra Explorer. Todos os direitos reservados. Licenciado para operação interplanetária.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
